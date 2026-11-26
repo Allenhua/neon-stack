@@ -174,7 +174,7 @@
       S.score += 1 + Math.min(S.combo, 5);
       S.flash = 0.5;
       addParticles(cur.x + cur.w / 2, S.topY + BH, 18, cur.hue, 140);
-      addPop(cur.x + cur.w / 2, S.topY + BH, S.combo > 1 ? 'PERFECT x' + S.combo : 'PERFECT', 55);
+      addPop(cur.x + cur.w / 2, S.topY + BH * 2.6, S.combo > 1 ? 'PERFECT x' + S.combo : 'PERFECT', 55);
       blip(660 + Math.min(S.combo, 6) * 70, 0.11, 'sine', 0.075);
     } else {
       S.combo = 0;
